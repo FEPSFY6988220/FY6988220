@@ -1,22 +1,70 @@
+
 <!DOCTYPE html>
+<html lang="en">
 
-<html> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
- 
-    <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">
+    <title>ENG0018 Computer Laboratory 2026/27</title>
 
-    <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
-    <h2>Student URN: 6988220</h2>
-
-    <hr>
-
-    <h2 style="font-family:calibri;">
-    <b>Conference Paper: Can Sustainable Advancements in Biomedical Engineering Be Used to Bridge the Health Disparity Crisis in Rural Africa?</b>
-    </h2>
-
-    <hr>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 
     <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #263238;
+            background-color: #f7f9fc;
+            line-height: 1.7;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .banner {
+            max-width: 1200px;
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: auto;
+        }
+
+        .article-content {
+            max-width: 950px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 3px 14px rgba(0,0,0,0.07);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: Calibri, Arial, sans-serif;
+        }
+
+        .article-content h3 {
+            color: #176b68;
+            border-bottom: 2px solid #d7e9e7;
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+
+        .article-content h4 {
+            color: #315c70;
+            margin-top: 25px;
+        }
+
+        .article-text {
+            text-align: justify;
+            margin-bottom: 18px;
+            line-height: 1.8;
+        }
+
+        p.ex1 {
+            margin-left: 50px;
+            margin-right: 50px;
+            line-height: 1.5;
+        }
+
         table {
             font-family: Arial, sans-serif;
             border-collapse: collapse;
@@ -33,71 +81,72 @@
             background-color: #dddddd;
         }
 
-        p.ex1 {
-            margin-left: 50px;
-            margin-right: 50px;
-            line-height: 1.5;
-        } 
-     /* Article appearance */
-body {
-    font-family: Arial, sans-serif;
-    color: #263238;
-    background-color: #f7f9fc;
-    line-height: 1.7;
-}
+        #totalWordCount {
+            background-color: #e5f2f0;
+            color: #176b68;
+            padding: 12px 18px;
+            border-radius: 8px;
+            font-weight: bold;
+            text-align: center;
+            max-width: 300px;
+            margin: 25px auto;
+        }
 
-.article-content {
-    max-width: 950px;
-    margin: 30px auto;
-    padding: 30px;
-    background-color: #ffffff;
-    border-radius: 12px;
-    box-shadow: 0 3px 14px rgba(0,0,0,0.07);
-}
+        .article-content a {
+            color: #176b68;
+        }
 
-.article-content h3 {
-    color: #176b68;
-    border-bottom: 2px solid #d7e9e7;
-    padding-bottom: 8px;
-    margin-top: 30px;
-}
+        .article-content a:hover {
+            color: #d17b35;
+        }
 
-.article-content h4 {
-    color: #315c70;
-    margin-top: 25px;
-}
+        .references li {
+            margin-bottom: 14px;
+            overflow-wrap: anywhere;
+        }
 
-.article-text {
-    text-align: justify;
-    margin-bottom: 18px;
-    line-height: 1.8;
-}
+        video {
+            display: block;
+            width: 100%;
+            max-width: 850px;
+            margin: 20px auto;
+        }
 
-#totalWordCount {
-    background-color: #e5f2f0;
-    color: #176b68;
-    padding: 12px 18px;
-    border-radius: 8px;
-    font-weight: bold;
-    text-align: center;
-    max-width: 300px;
-    margin: 25px auto;
-}
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
 
-.article-content a {
-    color: #176b68;
-}
+            .article-content {
+                padding: 18px;
+            }
 
-.article-content a:hover {
-    color: #d17b35;
-}
+            table {
+                width: 100%;
+            }
+
+            p.ex1 {
+                margin-left: 10px;
+                margin-right: 10px;
+            }
+        }
     </style>
 </head>
 
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<body>
 
-<body style="background-color:#FFFFFF; margin-left:50px;">
+    <img src="WebBanner2026.png" alt="Banner" class="banner">
+
+    <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
+    <h2>Student URN: 6988220</h2>
+
+    <hr>
+
+    <h2>
+        <b>Conference Paper: Can Sustainable Advancements in Biomedical Engineering Be Used to Bridge the Health Disparity Crisis in Rural Africa?</b>
+    </h2>
+
+    <hr>
 
     <h3>Table of Contents</h3>
 
@@ -126,6 +175,10 @@ body {
             <td>References</td>
             <td><a href="#References">Go to References</a></td>
         </tr>
+        <tr>
+            <td>Presentation</td>
+            <td><a href="#Presentation">Go to Presentation</a></td>
+        </tr>
     </table>
 
     <hr>
@@ -138,105 +191,168 @@ body {
 
     <hr>
 
-   
+    <div class="article-content">
 
-<div class="article-content">
+        <h3 id="Introduction">1. Introduction</h3>
 
-<h3 id="Introduction">1. Introduction</h3>
+        <p class="article-text">
+            Across rural Africa, preventable illness is compounded by long journeys to clinics, shortages of trained health professionals and limited access to reliable diagnostic and treatment technologies. These challenges reflect inequalities in infrastructure, resources and healthcare distribution. A clinic may have trained staff but lack functioning equipment, while another may possess devices but have no technician to maintain them. Access to technology does not automatically translate into better patient care.
+        </p>
 
-<p class="article-text">
-Across rural Africa, preventable illness is compounded by long journeys to clinics, shortages of trained health professionals and limited access to reliable diagnostic and treatment technologies. These challenges reflect inequalities in infrastructure, resources and healthcare distribution. A clinic may have trained staff but lack functioning equipment, while another may possess devices but have no technician to maintain them. Access to technology does not automatically translate into better patient care.
-</p>
+        <p class="article-text">
+            Biomedical engineering (BME) applies engineering principles to medical and biological problems. It may help through the design, selection, installation and maintenance of medical technologies. However, innovation alone cannot guarantee equitable outcomes. Technologies must suit local environments, remain affordable throughout their lifespan and be supported by trained personnel. Research on collaboration between biomedical and electrical engineering highlights opportunities to translate technical developments into accessible healthcare, while emphasising implementation (Onuh et al., 2024). This article examines how sustainable biomedical engineering could reduce rural health disparities in Africa and what is needed to make its benefits equitable and lasting.
+        </p>
 
-<p class="article-text">
-Biomedical engineering (BME) applies engineering principles to medical and biological problems. It may help through the design, selection, installation and maintenance of medical technologies. However, innovation alone cannot guarantee equitable outcomes. Technologies must suit local environments, remain affordable throughout their lifespan and be supported by trained personnel. Research on collaboration between biomedical and electrical engineering highlights opportunities to translate technical developments into accessible healthcare, while emphasising implementation (Onuh et al., 2024). This article examines how sustainable biomedical engineering could reduce rural health disparities in Africa and what is needed to make its benefits equitable and lasting.
-</p>
+        <h3 id="Analysis">2. Analysis and Discussion</h3>
 
-<h3 id="Analysis">2. Analysis and Discussion</h3>
+        <h4>2.1 Rural Health Disparities and Healthcare Needs</h4>
 
-<h4>2.1 Rural Health Disparities and Healthcare Needs</h4>
+        <p class="article-text">
+            Rural health disparities describe differences in access to timely, affordable and effective healthcare, and in health outcomes, between rural and urban populations. Strasser, Kam and Regalado (2016) identify primary healthcare access, sustainable rural service models, workforce supply and policy as interconnected factors in improving health equity. Rural disadvantage is shaped not only by distance, but also by whether facilities are adequately staffed, equipped and funded.
+        </p>
 
-<p class="article-text">
-Rural health disparities describe differences in access to timely, affordable and effective healthcare, and in health outcomes, between rural and urban populations. Strasser, Kam and Regalado (2016) identify primary healthcare access, sustainable rural service models, workforce supply and policy as interconnected factors in improving health equity. Rural disadvantage is shaped not only by distance, but also by whether facilities are adequately staffed, equipped and funded.
-</p>
+        <h4>2.2 Infrastructure, Workforce and Geographic Barriers</h4>
 
-<h4>2.2 Infrastructure, Workforce and Geographic Barriers</h4>
+        <p class="article-text">
+            Geographic isolation makes healthcare difficult to reach. Long journeys to clinics or specialist facilities involve transport costs and time away from work or family. Limited roads complicate referrals and the movement of patients, staff and supplies. Unreliable electricity can interrupt diagnostic equipment and refrigeration, while limited internet connectivity restricts digital health services and remote support. A device dependent on stable power, specialist parts or internet access may be unsuitable where these resources are inconsistent.
+        </p>
 
-<p class="article-text">
-Geographic isolation makes healthcare difficult to reach. Long journeys to clinics or specialist facilities involve transport costs and time away from work or family. Limited roads complicate referrals and the movement of patients, staff and supplies. Unreliable electricity can interrupt diagnostic equipment and refrigeration, while limited internet connectivity restricts digital health services and remote support. A device dependent on stable power, specialist parts or internet access may be unsuitable where these resources are inconsistent.
-</p>
+        <p class="article-text">
+            Workforce shortages create further difficulties. Facilities need clinicians as well as people able to install, calibrate, operate and repair equipment. The East African report describes how imported devices can be poorly adapted to local conditions and difficult or expensive to service without specialist support (Raxworthy, Ssekitoleko and Makobore, 2022). Access should therefore be measured not only by the number of devices purchased, but by whether they remain safe and functional throughout their useful life.
+        </p>
 
-<p class="article-text">
-Workforce shortages create further difficulties. Facilities need clinicians as well as people able to install, calibrate, operate and repair equipment. The East African report describes how imported devices can be poorly adapted to local conditions and difficult or expensive to service without specialist support (Raxworthy, Ssekitoleko and Makobore, 2022). Access should therefore be measured not only by the number of devices purchased, but by whether they remain safe and functional throughout their useful life.
-</p>
+        <h4>2.3 Sustainable Biomedical Engineering as a Response</h4>
 
-<h4>2.3 Sustainable Biomedical Engineering as a Response</h4>
+        <p class="article-text">
+            Sustainable biomedical engineering prioritises technologies that match local clinical needs, infrastructure and maintenance capacity. This does not always mean developing the most advanced device: a robust, repairable technology may be more useful than a sophisticated imported system requiring specialist servicing or costly replacement parts. The East African report highlights appropriate design, procurement and equipment lifecycle management (Raxworthy et al., 2022). This shifts attention from purchase price to total cost, including installation, training, consumables, maintenance and replacement.
+        </p>
 
-<p class="article-text">
-Sustainable biomedical engineering prioritises technologies that match local clinical needs, infrastructure and maintenance capacity. This does not always mean developing the most advanced device: a robust, repairable technology may be more useful than a sophisticated imported system requiring specialist servicing or costly replacement parts. The East African report highlights appropriate design, procurement and equipment lifecycle management (Raxworthy et al., 2022). This shifts attention from purchase price to total cost, including installation, training, consumables, maintenance and replacement.
-</p>
+        <p class="article-text">
+            Collaboration between biomedical and electrical engineers can support this approach. Biomedical engineers contribute knowledge of clinical needs and patient safety, while electrical engineers address power systems, electronics and equipment reliability. Onuh et al. (2024) compare healthcare advancement in Nigeria and the United States, highlighting interdisciplinary work and the need to connect research with implementation. In rural settings, collaboration could help adapt devices to available power supplies and make equipment more robust and maintainable. Healthcare professionals and intended users should be involved in design.
+        </p>
 
-<p class="article-text">
-Collaboration between biomedical and electrical engineers can support this approach. Biomedical engineers contribute knowledge of clinical needs and patient safety, while electrical engineers address power systems, electronics and equipment reliability. Onuh et al. (2024) compare healthcare advancement in Nigeria and the United States, highlighting interdisciplinary work and the need to connect research with implementation. In rural settings, collaboration could help adapt devices to available power supplies and make equipment more robust and maintainable. Healthcare professionals and intended users should be involved in design.
-</p>
+        <h4>2.4 Affordable Diagnostic and Medical Technologies</h4>
 
-<h4>2.4 Affordable Diagnostic and Medical Technologies</h4>
+        <p class="article-text">
+            Affordable point-of-care diagnostic tools may allow tests to be carried out closer to patients, reducing dependence on distant laboratories and supporting timely clinical decisions. Portable devices could help where patients would otherwise travel long distances for basic investigations. However, devices must be clinically validated, accurate, supplied with suitable consumables and supported by staff trained to interpret results. A low-cost device that produces unreliable results or cannot be recalibrated may create risks rather than improve care.
+        </p>
 
-<p class="article-text">
-Affordable point-of-care diagnostic tools may allow tests to be carried out closer to patients, reducing dependence on distant laboratories and supporting timely clinical decisions. Portable devices could help where patients would otherwise travel long distances for basic investigations. However, devices must be clinically validated, accurate, supplied with suitable consumables and supported by staff trained to interpret results. A low-cost device that produces unreliable results or cannot be recalibrated may create risks rather than improve care.
-</p>
+        <p class="article-text">
+            Repairable equipment is another option. Replaceable components, accessible manuals and locally obtainable parts make maintenance more practical. Facilities also need maintenance schedules, equipment inventories, fault-reporting procedures and technicians. Raxworthy et al. (2022) identify gaps in training, professional organisation and equipment management, emphasising stronger training, regulation, procurement and lifecycle management. Sustainability is therefore both a design feature and an organisational responsibility.
+        </p>
 
-<p class="article-text">
-Repairable equipment is another option. Replaceable components, accessible manuals and locally obtainable parts make maintenance more practical. Facilities also need maintenance schedules, equipment inventories, fault-reporting procedures and technicians. Raxworthy et al. (2022) identify gaps in training, professional organisation and equipment management, emphasising stronger training, regulation, procurement and lifecycle management. Sustainability is therefore both a design feature and an organisational responsibility.
-</p>
+        <h4>2.5 Renewable Energy and Implementation Challenges</h4>
 
-<h4>2.5 Renewable Energy and Implementation Challenges</h4>
+        <p class="article-text">
+            Renewable energy, including solar systems with battery storage, may support clinics where electricity is unreliable. Such systems could power selected services, including lighting, communications, refrigeration and diagnostic equipment. Their suitability depends on energy demand, installation costs, battery replacement and maintenance. Solar power is a context-specific option, not a universal solution; the sources discussed here do not demonstrate that one system will work in every rural setting.
+        </p>
 
-<p class="article-text">
-Renewable energy, including solar systems with battery storage, may support clinics where electricity is unreliable. Such systems could power selected services, including lighting, communications, refrigeration and diagnostic equipment. Their suitability depends on energy demand, installation costs, battery replacement and maintenance. Solar power is a context-specific option, not a universal solution; the sources discussed here do not demonstrate that one system will work in every rural setting.
-</p>
+        <p class="article-text">
+            Implementation depends on financing, regulation and workforce development. The East African report identifies shortages of skills and resources, limited capacity to move innovations into practice, and procurement and regulatory barriers (Raxworthy et al., 2022). Devices must meet safety and performance standards, while unclear approval processes can delay innovation. Facilities must budget for installation, training, electricity, consumables, servicing and replacement. Training should include technicians and engineers as well as clinicians. Regional training institutions and professional networks can strengthen local expertise.
+        </p>
 
-<p class="article-text">
-Implementation depends on financing, regulation and workforce development. The East African report identifies shortages of skills and resources, limited capacity to move innovations into practice, and procurement and regulatory barriers (Raxworthy et al., 2022). Devices must meet safety and performance standards, while unclear approval processes can delay innovation. Facilities must budget for installation, training, electricity, consumables, servicing and replacement. Training should include technicians and engineers as well as clinicians. Regional training institutions and professional networks can strengthen local expertise.
-</p>
+        <h4>2.6 Community Partnership and Health-System Support</h4>
 
-<h4>2.6 Community Partnership and Health-System Support</h4>
+        <p class="article-text">
+            Sustainable solutions require community partnership and health-system support. Strasser et al. (2016) emphasise community involvement and local capacity in rural healthcare. Patients, clinicians, technicians and community representatives can identify priorities, assess whether devices are practical and recognise barriers to use. Local involvement can help ensure technologies are trusted, appropriately used and maintained. Biomedical engineering should be integrated into primary healthcare planning, not treated as a stand-alone technical intervention.
+        </p>
 
-<p class="article-text">
-Sustainable solutions require community partnership and health-system support. Strasser et al. (2016) emphasise community involvement and local capacity in rural healthcare. Patients, clinicians, technicians and community representatives can identify priorities, assess whether devices are practical and recognise barriers to use. Local involvement can help ensure technologies are trusted, appropriately used and maintained. Biomedical engineering should be integrated into primary healthcare planning, not treated as a stand-alone technical intervention.
-</p>
+        <h3 id="Conclusion">3. Conclusion</h3>
 
-<h3 id="Conclusion">3. Conclusion</h3>
+        <p class="article-text">
+            Sustainable biomedical engineering can help reduce rural health disparities in Africa, but cannot independently resolve inequalities caused by poverty, distance, workforce shortages and weak infrastructure. Its contribution lies in making technologies appropriate, affordable, reliable and maintainable. Diagnostics, repairable devices and suitable renewable energy systems may extend services when supported by training, financing, regulation and maintenance. Evidence from East Africa highlights investment in people, institutions, procurement and equipment lifecycle management (Raxworthy et al., 2022), while rural healthcare research stresses community priorities and local workforce capacity (Strasser et al., 2016). Progress will depend on technologies shaped by communities and supported by health systems capable of sustaining them.
+        </p>
 
-<p class="article-text">
-Sustainable biomedical engineering can help reduce rural health disparities in Africa, but cannot independently resolve inequalities caused by poverty, distance, workforce shortages and weak infrastructure. Its contribution lies in making technologies appropriate, affordable, reliable and maintainable. Diagnostics, repairable devices and suitable renewable energy systems may extend services when supported by training, financing, regulation and maintenance. Evidence from East Africa highlights investment in people, institutions, procurement and equipment lifecycle management (Raxworthy et al., 2022), while rural healthcare research stresses community priorities and local workforce capacity (Strasser et al., 2016). Progress will depend on technologies shaped by communities and supported by health systems capable of sustaining them.
-</p>
+    </div>
 
-</div>
+    <!-- Presentation video -->
 
+    <div class="article-content" id="Presentation">
 
-    <h3 id="References">4. References</h3>
+        <h3>5. Presentation</h3>
 
-    <p>
-        1. World Health Organization (WHO). Energy and health.
-        <a href="https://www.who.int/health-topics/energy-and-health" target="_blank">
-            Available from the WHO website.
-        </a>
-    </p>
+        <p>
+            The video below presents the main ideas discussed in this paper.
+        </p>
 
-    <p>
-        2. World Bank. Access to electricity (% of population).
-        <a href="https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS" target="_blank">
-            World Development Indicators.
-        </a>
-    </p>
+        <video controls>
+            <source src="presentation.mp4" type="video/mp4">
+            Your browser does not support the video element.
+        </video>
 
-    <p>
-        3. World Health Organization (WHO). Medical devices.
-        <a href="https://www.who.int/health-topics/medical-devices" target="_blank">
-            Available from the WHO website.
-        </a>
-    </p>
+    </div>
+
+    <!-- References -->
+
+    <div class="article-content">
+
+        <h3 id="References">4. References</h3>
+
+        <h4>Sources used in the paper</h4>
+
+        <ol class="references">
+
+            <li>
+                Onuh, J.E. et al. (2024) ‘Harnessing synergy between biomedical and electrical engineering: A comparative analysis of healthcare advancement in Nigeria and the USA’, <i>World Journal of Advanced Engineering Technology and Sciences</i>, 11(2), pp. 628–649.
+                <a href="https://doi.org/10.30574/wjaets.2024.11.2.0152" target="_blank">https://doi.org/10.30574/wjaets.2024.11.2.0152</a>
+            </li>
+
+            <li>
+                Raxworthy, M., Ssekitoleko, R. and Makobore, P.N. (2022) <i>Biomedical Engineering as a Driver for Healthcare Improvements in East Africa</i>. University of Leeds.
+                <a href="https://eprints.whiterose.ac.uk/id/eprint/196342/" target="_blank">Available online</a>.
+            </li>
+
+            <li>
+                Strasser, R., Kam, S.M. and Regalado, S.M. (2016) ‘Rural Health Care Access and Policy in Developing Countries’, <i>Annual Review of Public Health</i>, 37, pp. 395–412.
+                <a href="https://doi.org/10.1146/annurev-publhealth-032315-021507" target="_blank">https://doi.org/10.1146/annurev-publhealth-032315-021507</a>
+            </li>
+
+        </ol>
+
+        <hr>
+
+        <h4>Images used in the presentation</h4>
+
+        <ol class="references">
+
+            <li>
+                Ngwenya, T.N. (2021) ‘Early signs of impact in rural health facilities in Zambia: Energy-efficient solar-charged medical appliances’, <i>Frontier Tech Hub</i>, 11 March.
+                <a href="https://medium.com/frontier-technologies-hub/early-signs-of-impact-in-rural-health-facilities-in-zambia-energy-efficient-solar-charged-medical-c1d3e8d90e57" target="_blank">View source</a>.
+            </li>
+
+            <li>
+                Moreiras, M. (2025) ‘U.S. Helped Beat Back Malaria in Guinea. Now, the Disease Is Set To Soar’, <i>Pulitzer Center</i>.
+                <a href="https://pulitzercenter.org/stories/us-helped-beat-back-malaria-guinea-now-disease-set-soar" target="_blank">View source</a>.
+            </li>
+
+            <li>
+                Kileku, N.E. (2021) ‘Rural health facilities in Kisumu, Kenya’, <i>Geneva Foundation for Medical Education and Research</i>, 15 September.
+                <a href="https://www.gfmer.ch/gfmervoices/Nailantei-Kileku-8.htm" target="_blank">View source</a>.
+            </li>
+
+            <li>
+                BauNetz Wissen (n.d.) ‘Mount Sinai Kyabirwa Surgical Facility in Jinja’.
+                <a href="https://www.baunetzwissen.de/bauphysik/objekte/sonderbauten/mount-sinai-kyabirwa-surgical-facility-in-jinja-7133309" target="_blank">View source</a>.
+                Check the credit below your chosen photograph and add Bob Ditty or Will Boase if named there.
+            </li>
+
+            <li>
+                Clinton Health Access Initiative (2017) ‘A government-led approach to increasing access to oxygen in Nigeria’, 14 November.
+                <a href="https://www.clintonhealthaccess.org/blog/government-led-approach-accessing-oxygen-nigeria/" target="_blank">View source</a>.
+            </li>
+
+            <li>
+                Egbe Medical Mission (n.d.) ‘Empowering Heroes: Training Nurses to Transform Healthcare in Rural Africa’.
+                <a href="https://egbemedicalmission.org/empowering-heroes-training-nurses-to-transform-healthcare-in-rural-africa/" target="_blank">View source</a>.
+            </li>
+
+        </ol>
+
+        <p>
+            Accessed: 17 December 2026.
+        </p>
+
+    </div>
 
     <hr>
 
@@ -296,40 +412,39 @@ Sustainable biomedical engineering can help reduce rural health disparities in A
         document.addEventListener('DOMContentLoaded', getLastUpdatedTime);
     </script>
 
- 
-<!-- Word Count -->
+    <!-- Word Count -->
 
-<hr>
+    <hr>
 
-<p id="totalWordCount">Calculating word count...</p>
+    <p id="totalWordCount">Calculating word count...</p>
 
-<script>
-    function displayTotalWordCount() {
+    <script>
+        function displayTotalWordCount() {
 
-        const paragraphs = document.querySelectorAll(".article-text");
+            const paragraphs = document.querySelectorAll(".article-text");
 
-        let totalWordCount = 0;
+            let totalWordCount = 0;
 
-        paragraphs.forEach(function(paragraph) {
+            paragraphs.forEach(function(paragraph) {
 
-            const text = paragraph.innerText.trim();
+                const text = paragraph.innerText.trim();
 
-            if (text !== "") {
-                totalWordCount += text.split(/\s+/).length;
-            }
+                if (text !== "") {
+                    totalWordCount += text.split(/\s+/).length;
+                }
 
-        });
+            });
 
-        document.getElementById("totalWordCount").innerText =
-            "Article Word Count: " + totalWordCount;
-    }
+            document.getElementById("totalWordCount").innerText =
+                "Article Word Count: " + totalWordCount;
+        }
 
-    document.addEventListener(
-        "DOMContentLoaded",
-        displayTotalWordCount
-    );
-</script>
+        document.addEventListener(
+            "DOMContentLoaded",
+            displayTotalWordCount
+        );
+    </script>
+
 </body>
 </html>
 
-   
